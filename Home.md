@@ -11,9 +11,8 @@ Welcome to DVM wiki.
 |         `current`          | v0.1.0 | Display the current version of Deno.              |        Coming Soon        |
 |        `deactivate`        | v0.5.1 | Deactivate Deno on the current shell.             |        Coming Soon        |
 |          `doctor`          | v0.3.1 | Find and fix invalid / corrupted versions.        |        Coming Soon        |
-|           `help`           | v0.1.0 | Show dvm help message.                            |        Coming Soon        |
 |         `install`          | v0.1.0 | Download and install Deno.                        | [More](./Command-install) |
-|        `ls`, `list`        | v0.1.0 | List all installed versions.                      |        Coming Soon        |
+|        `ls`, `list`        | v0.1.0 | List all installed versions.                      |  [More](./Command-list)   |
 | `ls-remote`, `list-remote` | v0.1.0 | List all remote versions.                         |        Coming Soon        |
 |          `purge`           | v0.3.2 | Remove dvm from your computer.                    |        Coming Soon        |
 |           `run`            | v0.2.0 | Run Deno on the specified version with arguments. |        Coming Soon        |
