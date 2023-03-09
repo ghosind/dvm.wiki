@@ -2,41 +2,51 @@
 
 > Available since v0.1.0.
 
-Download and install the latest or the specific Deno from network. It will skip the download step if binary file was downloaded.
+Download and install Deno of the specific version or the latest version. This command will try to install the version in the following order:
+
+- Version from parameter.
+- Version from .dvmrc file in the current working directory. (Since v0.3.3)
+- Version from .dvmrc file in the user home directory. (Since v0.7.1)
+- The latest version. (Since v0.3.4)
+
+Since DVM v0.7.1, the `install` command will set the new version to the active version for this terminal session. This command will also set the new version to the `default` version if no `default` alias has been set.
 
 ## Usage
 
 ```
-dvm install [version] [--registry=<registry>]
+dvm install [version] [--registry=<registry>] [--skip-validation]
 ```
 
-## Option Parameters
+## Optional Parameters
 
 - `version`
 
-  Specify the installing Deno version. DVM will install the version read from `.dvmrc` file, or the latest Deno version if the `version` parameter is not provided.
+  The Deno version to install.
 
 - `--registry=<registry>`
 
   > Since v0.3.4.
 
-  Specify the Deno binary files downloading registry, and the registry downloading link must be `<registry>/<version>/deno_<os_arch>.[gz|zip]`. Default is `https://github.com/denoland/deno/releases/download`.
+  The mirror URL address for Deno binary files. The downloading URL link must be `<registry>/<version>/deno_<os_arch>.[gz|zip]`.
 
-- `--quiet`
+  For example: `https://github.com/denoland/deno/releases/download`.
 
-  > Since v0.6.0
+- `--skip-validation`
 
-  Run command with quiet mode, it'll hide most of the output messages.
+  > Since v0.6.2.
+
+  Skip Deno version validation.
 
 ## Example
 
-- Install the latest Deno (no `.dvmrc` file in the current directory):
+- Install the latest Deno (no `.dvmrc` file in the current directory or user home directory):
 
   ```bash
   dvm install
   # No .dvmrc file found
   #
   # try to getting deno latest version ...
+  # Found deno latest version v1.15.2
   # Downloading and installing deno v1.15.2...
   # Deno v1.15.2 has installed.
   ```
@@ -55,6 +65,7 @@ dvm install [version] [--registry=<registry>]
   cat .dvmrc
   # v1.0.0
   dvm install
+  # Found './.dvmrc' with version v1.0.0
   # Downloading and installing deno v1.0.0...
   # Deno v1.0.0 has installed.
   ```

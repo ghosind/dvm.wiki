@@ -7,7 +7,7 @@ Welcome to DVM wiki.
 |          Command           | Since  | Description                                       |           Link            |
 | :------------------------: | :----: | :------------------------------------------------ | :-----------------------: |
 |          `alias`           | v0.2.0 | Set an alias name to the specific version.        |        Coming Soon        |
-|          `clean`           | v0.1.0 | Remove all downloaded packages.                   |        Coming Soon        |
+|          `clean`           | v0.1.0 | Remove all downloaded packages.                   |  [More](./Command.clean)  |
 |         `current`          | v0.1.0 | Display the current version of Deno.              |        Coming Soon        |
 |        `deactivate`        | v0.5.1 | Deactivate Deno on the current shell.             |        Coming Soon        |
 |          `doctor`          | v0.3.1 | Find and fix invalid / corrupted versions.        |        Coming Soon        |
